@@ -1,8 +1,7 @@
 ## [Design Models](https://github.com/calvin-cs262-fall2019-teamD/client/wiki/Design-Models)
 Domain Model, User Interface Model
 
-## [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamD/client/wiki/Supplemental-Specification)
-FURPS
+## [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamD/client/wiki/Supplemental-Specifications)
 
 ## [Presentation Materials (To Be Updated)](https://github.com/calvin-cs262-fall2019-teamD/client/wiki/Presentation-Materials)
 Preparation for presentation- vision, analysis & design, demonstration, status report, Q&A.
