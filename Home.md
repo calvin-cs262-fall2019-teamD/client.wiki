@@ -1,5 +1,4 @@
 ## [Design Models](https://github.com/calvin-cs262-fall2019-teamD/client/wiki/Design-Models)
-Domain Model, User Interface Model
 
 ## [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamD/client/wiki/Supplemental-Specifications)
 
