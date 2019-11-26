@@ -1,4 +1,8 @@
-## [Design Models](https://github.com/calvin-cs262-fall2019-teamD/client/wiki/Design-Models)
+# [Domain Model](https://github.com/calvin-cs262-fall2019-teamD/client/blob/master/Project%20Materials/DomainUIModel/DomainModel.png)
+
+# [UI Model](https://github.com/calvin-cs262-fall2019-teamD/client/blob/master/Project%20Materials/DomainUIModel/UI_Board.PNG)
+
+# [Deployment Model]
 
 ## [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamD/client/wiki/Supplemental-Specifications)
 
@@ -7,4 +11,4 @@ Preparation for presentation- vision, analysis & design, demonstration, status r
 
 ## [UI Demo Link](https://xd.adobe.com/view/cc83f594-d6ec-4b27-4833-e988351801c3-bab2/?fullscreen&hints=off)
 
-## [Database Schema](https://github.com/calvin-cs262-fall2019-teamD/client/blob/master/postgresql/database.sql)
+## [Database Schema](https://github.com/calvin-cs262-fall2019-teamD/client/blob/master/Project%20Materials/postgresql/database.sql)
