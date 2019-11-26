@@ -1,8 +1,8 @@
-# [Domain Model](https://github.com/calvin-cs262-fall2019-teamD/client/blob/master/Project%20Materials/DomainUIModel/DomainModel.png)
+### [Domain Model](https://github.com/calvin-cs262-fall2019-teamD/client/blob/master/Project%20Materials/DomainUIModel/DomainModel.png)
 
-# [UI Model](https://github.com/calvin-cs262-fall2019-teamD/client/blob/master/Project%20Materials/DomainUIModel/UI_Board.PNG)
+### [UI Model](https://github.com/calvin-cs262-fall2019-teamD/client/blob/master/Project%20Materials/DomainUIModel/UI_Board.PNG)
 
-# [Deployment Model]
+### [Deployment Model]
 
 ## [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamD/client/wiki/Supplemental-Specifications)
 
