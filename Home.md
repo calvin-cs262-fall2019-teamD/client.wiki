@@ -2,7 +2,8 @@
 
 ### [UI Model](https://github.com/calvin-cs262-fall2019-teamD/client/blob/master/Project%20Materials/DomainUIModel/UI%20model.png)
 
-### [Deployment Model]
+### [Deployment Model](https://github.com/calvin-cs262-fall2019-teamD/client/blob/master/Project%20Materials/Deployment%20Diagram.PNG)
+
 
 ## [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamD/client/wiki/Supplemental-Specifications)
 
